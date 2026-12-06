@@ -8,7 +8,7 @@
   <meta property="og:title" content="Pack Créateur IA 2027 — Pubs animées, Site Pro & Copywriting IA">
   <meta property="og:description" content="3 formations + 4 bonus + 41 Skills Claude. 24 900 FCFA (au lieu de 39 900 F) pour les 30 premiers. Paiement Mobile Money & Carte.">
   <meta property="og:image" content="media/djobdici.jpg">
-  <meta name="theme-color" content="#040406">
+  <meta name="theme-color" content="#07080d">
 
   <!-- Fonts: Outfit (punchy uppercase display like useprocess.xyz) + Inter + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,11 +29,11 @@
 
   <style>
     :root {
-      --bg: #040406;
-      --surface: #0b0c10;
-      --surface-2: #11131a;
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.16);
+      --bg: #07080d;
+      --surface: #10121a;
+      --surface-2: #171a25;
+      --border: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.22);
       --white: #ffffff;
       --text: #e4e8f0;
       --muted: #a3abbd;
@@ -66,8 +66,8 @@
     .ambient {
       position: fixed; inset: 0; pointer-events: none; z-index: 0;
       background:
-        radial-gradient(920px 440px at 50% -6%, rgba(34, 96, 255, 0.18), transparent 65%),
-        radial-gradient(620px 360px at 50% 42%, rgba(99, 102, 241, 0.07), transparent 70%);
+        radial-gradient(980px 480px at 50% -6%, rgba(34, 96, 255, 0.30), transparent 65%),
+        radial-gradient(700px 400px at 50% 42%, rgba(99, 102, 241, 0.12), transparent 70%);
     }
     .dot-grid {
       position: absolute; inset: 0; pointer-events: none; z-index: 0;
@@ -329,7 +329,7 @@
     /* ============================================================
        INFINITE MARQUEE WALL OF REAL WHATSAPP PROOFS (useprocess.xyz)
        ============================================================ */
-    .proof-section { overflow: hidden; padding: 92px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: radial-gradient(700px 300px at 50% 0%, rgba(34,96,255,0.09), transparent 70%); }
+    .proof-section { overflow: hidden; padding: 92px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: radial-gradient(700px 300px at 50% 0%, rgba(34,96,255,0.16), transparent 70%); }
     .marquee-outer {
       position: relative; width: 100%; overflow: hidden; margin-top: 44px;
       -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
@@ -442,6 +442,20 @@
     .vid-foot { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-top: 1px solid var(--border); }
     .vid-foot strong { color: var(--white); font-size: 15px; }
     .vid-foot span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+
+    /* Réalisations élèves : 4 pubs verticales 9:16 + 1 intro 16:9 */
+    .eleves-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (min-width: 860px) { .eleves-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+    .vid-box.tall { aspect-ratio: 9 / 16; }
+    .eleves-grid .vid-foot { flex-direction: column; align-items: flex-start; gap: 3px; padding: 12px 14px; }
+    .eleves-grid .vid-foot strong { font-size: 14px; line-height: 1.25; }
+    .eleves-grid .vid-play-btn { width: 50px; height: 50px; font-size: 16px; }
+    .eleves-wide { max-width: 640px; margin: 16px auto 0; }
+    .eleve-badge {
+      position: absolute; left: 8px; top: 8px; z-index: 2; pointer-events: none;
+      padding: 4px 8px; border-radius: 6px; background: rgba(0, 182, 122, 0.92); color: #fff;
+      font-family: var(--font-mono); font-size: 10px; font-weight: 600; letter-spacing: 0.04em;
+    }
 
     /* Site IA Pro — 5 Live Phone Mockups Showcase (clean bezel crop, zero outer background) */
     .sites-grid {
@@ -571,7 +585,7 @@
     .btn-wa:hover { background: rgba(0, 182, 122, 0.22); }
 
     /* Multi-Column Studio Footer (useprocess.xyz style) */
-    footer { border-top: 1px solid var(--border); padding: 64px 0 36px; font-size: 13.5px; color: var(--muted); background: #030305; }
+    footer { border-top: 1px solid var(--border); padding: 64px 0 36px; font-size: 13.5px; color: var(--muted); background: #05060a; }
     .foot-grid {
       display: grid; grid-template-columns: 1fr; gap: 36px; margin-bottom: 48px;
     }
@@ -602,6 +616,55 @@
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
     }
     @media (min-width: 768px) { .mobile-bar { display: none; } }
+
+    /* ============================================================
+       EFFETS : brillance CTA, lueurs, projecteur au survol
+       ============================================================ */
+    .cta-split { position: relative; overflow: hidden; isolation: isolate; }
+    .cta-split::after {
+      content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: -1; pointer-events: none;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+      transform: skewX(-20deg); animation: ctaShine 4.5s ease-in-out infinite;
+    }
+    @keyframes ctaShine { 0%, 62% { left: -60%; } 100% { left: 130%; } }
+    @keyframes ctaGlow {
+      0%, 100% { box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 0 0 1px rgba(59,116,255,0.6), 0 14px 40px rgba(34,96,255,0.42); }
+      50% { box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 0 0 1px rgba(96,150,255,0.9), 0 16px 60px rgba(34,96,255,0.75); }
+    }
+
+    h1.display-title { filter: drop-shadow(0 0 28px rgba(59, 116, 255, 0.22)); }
+
+    .glass-card, .vid-card, .show-card, .site-card { transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s; }
+    .glass-card:hover, .vid-card:hover, .show-card:hover {
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 40px rgba(34, 96, 255, 0.14);
+    }
+    .vid-card:hover { transform: translateY(-3px); }
+    /* Projecteur bleu qui suit la souris (desktop) */
+    .glass-card::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.3s;
+      background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), rgba(59, 116, 255, 0.14), transparent 60%);
+    }
+    .glass-card:hover::before { opacity: 1; }
+
+    /* ============================================================
+       ANIMATIONS D'ENTRÉE (hero) — désactivées si mouvement réduit
+       ============================================================ */
+    @keyframes heroIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-center > * { animation: heroIn 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+      .hero-center > :nth-child(2) { animation-delay: 0.08s; }
+      .hero-center > :nth-child(3) { animation-delay: 0.16s; }
+      .hero-center > .cta-split { animation: heroIn 0.7s 0.24s cubic-bezier(0.2, 0.7, 0.2, 1) backwards, ctaGlow 2.8s 1.2s ease-in-out infinite; }
+      .hero-center > :nth-child(5) { animation-delay: 0.32s; }
+      .hero-center > :nth-child(6) { animation-delay: 0.4s; }
+      .showcase-grid { animation: heroIn 0.8s 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+    }
+    /* Apparition au scroll : la classe .rv est posée par le JS (le contenu reste visible sans JS) */
+    .rv { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .cta-split::after, .marquee-track, .chevrons span { animation: none; }
+      .rv { opacity: 1; }
+    }
   </style>
 </head>
 <body>
@@ -1019,6 +1082,86 @@
             </div>
             <div class="vid-foot"><strong>Créer du contenu</strong><span>TIKTOK / REELS / WHATSAPP · 9:16</span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RÉALISATIONS ÉLÈVES (pubs livrées par les élèves à de vrais clients)
+         ============================================================ -->
+    <section id="eleves" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">RÉALISATIONS ÉLÈVES · VRAIES MARQUES, VRAIS CLIENTS</span>
+          <h2 class="display-title">ILS ONT SUIVI LA MÉTHODE.<br>VOILÀ LEURS PUBS.</h2>
+          <p class="sec-sub">Des pubs animées créées par nos élèves pour des marques à Kinshasa, Conakry et au Gabon. Clique sur une vidéo pour l'écouter avec le son.</p>
+        </div>
+
+        <div class="eleves-grid">
+          <div class="vid-card">
+            <div class="vid-box tall" data-video-card>
+              <span class="eleve-badge">ÉLÈVE</span>
+              <video playsinline preload="none" poster="media/eleve-bledilux-kintela.jpg">
+                <source src="media/eleve-bledilux-kintela.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Bledilux · Savon Kintela</strong><span>KINSHASA · 9:16</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box tall" data-video-card>
+              <span class="eleve-badge">ÉLÈVE</span>
+              <video playsinline preload="none" poster="media/eleve-supistem.jpg">
+                <source src="media/eleve-supistem.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Sup'Istem · Bourse Murima</strong><span>GABON · 9:16</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box tall" data-video-card>
+              <span class="eleve-badge">ÉLÈVE</span>
+              <video playsinline preload="none" poster="media/eleve-omalph.jpg">
+                <source src="media/eleve-omalph.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Omalph Consulting</strong><span>CONAKRY · 9:16</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box tall" data-video-card>
+              <span class="eleve-badge">ÉLÈVE</span>
+              <video playsinline preload="none" poster="media/eleve-bledilux-fenugrec.jpg">
+                <source src="media/eleve-bledilux-fenugrec.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Bledilux · Mélange Fenugrec</strong><span>KINSHASA · 9:16</span></div>
+          </div>
+        </div>
+
+        <div class="vid-card eleves-wide">
+          <div class="vid-box" data-video-card>
+            <span class="eleve-badge">ÉLÈVE</span>
+            <video playsinline preload="none" poster="media/eleve-lumecit.jpg">
+              <source src="media/eleve-lumecit.mp4" type="video/mp4">
+            </video>
+            <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+          </div>
+          <div class="vid-foot"><strong>Lumécit Production</strong><span>INTRO LOGO ANIMÉ · 16:9</span></div>
+        </div>
+
+        <div style="text-align: center; margin-top: 32px;">
+          <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout">
+            <span>Je veux faire pareil</span>
+            <span class="cta-price-pill">
+              <s>39 900 F</s>
+              <strong>24 900 FCFA</strong>
+            </span>
+          </a>
         </div>
       </div>
     </section>
@@ -1492,6 +1635,47 @@
   </div>
 
   <script>
+    // Apparition au scroll (fondu + montée, en cascade) et compteurs animés
+    const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const compter = (el) => {
+      const m = el.textContent.match(/^(\d[\d  ]*\d|\d)(.*)$/);
+      const cible = m ? +m[1].replace(/\D/g, '') : 0;
+      if (!cible) return;
+      const t0 = performance.now();
+      const etape = (t) => {
+        const p = Math.min((t - t0) / 1200, 1);
+        el.textContent = Math.round(cible * (1 - Math.pow(1 - p, 3))).toLocaleString('fr-FR').replace(/[  ]/g, ' ') + m[2];
+        if (p < 1) requestAnimationFrame(etape);
+      };
+      requestAnimationFrame(etape);
+    };
+    if (!calme && 'IntersectionObserver' in window) {
+      const cibles = document.querySelectorAll('main .sec-head, .glass-card, .vid-card, .site-card, .pricing-shell, .guar-card, .faq-wrap details, .meta-proof, .wa-recovery, .proof-section .cta-split');
+      const obs = new IntersectionObserver((entrees) => {
+        // décalage en cascade entre les éléments qui apparaissent ensemble
+        entrees.filter((e) => e.isIntersecting).forEach((e, i) => {
+          const el = e.target;
+          obs.unobserve(el);
+          el.classList.remove('rv');
+          el.animate([{ opacity: 0, transform: 'translateY(26px)' }, { opacity: 1, transform: 'none' }],
+            { duration: 700, delay: Math.min(i, 4) * 90, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)', fill: 'backwards' });
+          el.querySelectorAll('.roi-num').forEach(compter);
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      cibles.forEach((el) => { el.classList.add('rv'); obs.observe(el); });
+    }
+
+    // Projecteur au survol des cartes (souris uniquement)
+    if (matchMedia('(pointer: fine)').matches) {
+      document.addEventListener('pointermove', (e) => {
+        const c = e.target.closest && e.target.closest('.glass-card');
+        if (!c) return;
+        const r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    }
+
     // Side preview videos: autoplay on desktop only (hidden + not downloaded on mobile)
     if (matchMedia('(min-width: 900px)').matches) {
       document.querySelectorAll('[data-desktop-autoplay]').forEach((v) => v.play().catch(() => {}));
