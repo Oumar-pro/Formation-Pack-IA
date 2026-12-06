@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pack Créateur IA 2027 — Crée tes pubs animées, ton site et tes textes avec l'IA</title>
+  <meta name="description" content="3 formations en français, 41 Skills Claude et 4 bonus pour sortir ta première pub animée et ton premier site pro en 7 jours avec l'IA. 24 900 FCFA · Mobile Money · Garantie 7 jours.">
+  <meta property="og:title" content="Pack Créateur IA 2027 — Pubs animées, Site Pro & Copywriting IA">
+  <meta property="og:description" content="3 formations + 4 bonus + 41 Skills Claude. 24 900 FCFA (au lieu de 39 900 F) pour les 30 premiers. Paiement Mobile Money & Carte.">
+  <meta property="og:image" content="media/djobdici.jpg">
+  <meta name="theme-color" content="#040406">
+
+  <!-- Fonts: Outfit (punchy uppercase display like useprocess.xyz) + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1003678265702531');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1003678265702531&ev=PageView&noscript=1" alt=""></noscript>
+
+  <style>
+    :root {
+      --bg: #040406;
+      --surface: #0b0c10;
+      --surface-2: #11131a;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --white: #ffffff;
+      --text: #e4e8f0;
+      --muted: #a3abbd;
+      --blue: #2260ff;
+      --blue-bright: #3b74ff;
+      --blue-glow: rgba(34, 96, 255, 0.42);
+      --blue-text: #82a8ff; /* bleu lisible pour petits textes sur fond noir */
+      --green: #00b67a;
+      --green-soft: rgba(0, 182, 122, 0.12);
+      --wa-bg: #0b141a;
+      --wa-in: #1f2c34;
+      --wa-out: #005c4b;
+      --red: #ff3b4e;
+      --font-display: 'Outfit', 'Inter', sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--white); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; overflow-x: hidden; padding-bottom: 86px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    /* Ambient top spotlight + useprocess.xyz halftone dot-matrix texture */
+    .ambient {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(920px 440px at 50% -6%, rgba(34, 96, 255, 0.18), transparent 65%),
+        radial-gradient(620px 360px at 50% 42%, rgba(99, 102, 241, 0.07), transparent 70%);
+    }
+    .dot-grid {
+      position: absolute; inset: 0; pointer-events: none; z-index: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+      background-size: 18px 18px;
+      -webkit-mask-image: radial-gradient(ellipse 72% 62% at 50% 34%, #000 18%, transparent 78%);
+      mask-image: radial-gradient(ellipse 72% 62% at 50% 34%, #000 18%, transparent 78%);
+      opacity: 0.55;
+    }
+
+    .wrap { position: relative; z-index: 1; width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* ============================================================
+       NAVBAR (pixel-clean useprocess.xyz header — zero collision)
+       ============================================================ */
+    .nav {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(4, 4, 6, 0.82); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1280px; margin: 0 auto; padding: 12px 24px; min-height: 74px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .nav-left { display: flex; align-items: center; gap: 26px; }
+    .nav-logo {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 8px 14px; border-radius: 10px;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border-strong);
+      font-family: var(--font-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.08em; color: var(--white);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .nav-logo:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.28); }
+    .nav-links {
+      display: none; align-items: center; gap: 14px;
+      font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.07em;
+      color: var(--muted); text-transform: uppercase;
+    }
+    .nav-links a { transition: color 0.15s; padding: 4px 2px; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-sep { color: rgba(255,255,255,0.35); user-select: none; font-size: 10px; }
+    @media (min-width: 960px) { .nav-links { display: flex; } }
+
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .nav-tarif {
+      position: relative; display: none; align-items: center; justify-content: center;
+      padding: 9px 16px; border-radius: 10px;
+      background: rgba(255,255,255,0.02); border: 1px solid var(--border-strong);
+      font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em;
+      color: var(--text); text-transform: uppercase;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .nav-tarif:hover { border-color: rgba(255,255,255,0.3); color: var(--white); background: rgba(255,255,255,0.05); }
+    .nav-tarif-badge {
+      position: absolute; top: -11px; right: -6px;
+      background: linear-gradient(90deg, #2563eb, #3b82f6); color: #fff;
+      font-family: var(--font-sans); font-size: 9.5px; font-weight: 700; white-space: nowrap;
+      padding: 2px 7px; border-radius: 999px; transform: rotate(-2deg);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.55); border: 1px solid rgba(255,255,255,0.22);
+      letter-spacing: 0.01em; text-transform: none;
+    }
+    @media (min-width: 640px) { .nav-tarif { display: inline-flex; } }
+
+    .nav-start {
+      padding: 9px 20px; border-radius: 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.04) 100%);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.16);
+      font-size: 13.5px; font-weight: 600; color: var(--white);
+      transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .nav-start:hover {
+      background: var(--blue); border-color: var(--blue-bright);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 6px 20px var(--blue-glow);
+    }
+
+    /* Interactive Segmented Tab Switcher (APPLAB style) */
+    .seg-tabs {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px;
+      padding: 5px; border-radius: 999px;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      margin-bottom: 34px;
+    }
+    .seg-tab {
+      padding: 8px 18px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      color: var(--muted); transition: color 0.15s, background 0.15s;
+    }
+    .seg-tab:hover { color: var(--white); }
+    .seg-tab.active {
+      background: rgba(255,255,255,0.10); color: var(--white);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.14);
+    }
+    .site-card.is-hidden { display: none; }
+
+    /* ============================================================
+       SIGNATURE SPLIT-PILL BLUE CTA (useprocess.xyz)
+       ============================================================ */
+    .cta-split {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+      padding: 13px 16px 13px 24px; border-radius: 14px;
+      background: linear-gradient(180deg, #2d6bff 0%, #1a54eb 100%);
+      color: #ffffff; font-weight: 600; font-size: 15px; letter-spacing: -0.01em;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 0 0 1px rgba(59, 116, 255, 0.6),
+        0 14px 40px rgba(34, 96, 255, 0.42);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.18s ease;
+    }
+    .cta-split:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.07);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.45),
+        0 0 0 1px rgba(96, 150, 255, 0.8),
+        0 18px 50px rgba(34, 96, 255, 0.58);
+    }
+    .cta-price-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 11px; border-radius: 9px;
+      background: rgba(4, 10, 28, 0.38); border: 1px solid rgba(255, 255, 255, 0.18);
+      font-family: var(--font-mono); font-size: 13px;
+    }
+    .cta-price-pill s { color: rgba(255, 255, 255, 0.78); font-size: 11.5px; }
+    .cta-price-pill strong { color: #ffffff; font-weight: 700; }
+
+    /* ============================================================
+       METALLIC DISPLAY HEADLINES (useprocess.xyz)
+       ============================================================ */
+    .display-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.03em;
+      line-height: 0.98;
+      background: linear-gradient(180deg, #ffffff 35%, #bcc4d3 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    h1.display-title { font-size: clamp(36px, 6.2vw, 74px); }
+    h2.display-title { font-size: clamp(28px, 4.8vw, 56px); }
+
+    /* ============================================================
+       ABOVE THE FOLD: LIVE 3-VIDEO SHOWCASE STRIP + HERO
+       ============================================================ */
+    .hero-wrap { padding: 28px 0 70px; position: relative; z-index: 1; display: flex; flex-direction: column; }
+    /* Mobile : promesse + CTA d'abord, une seule vidéo (la vedette) en dessous */
+    .hero-wrap > .showcase-grid, .hero-wrap > .hero-center { width: 100%; }
+    .hero-wrap > .hero-center { order: -1; margin-bottom: 44px; }
+    .show-card.show-side { display: none; }
+    @media (min-width: 900px) {
+      .hero-wrap > .hero-center { order: 0; margin-bottom: 0; }
+      .show-card.show-side { display: flex; }
+    }
+
+    .showcase-grid {
+      display: grid; grid-template-columns: 1fr; gap: 18px;
+      max-width: 1260px; margin: 0 auto 48px; padding: 0 20px;
+    }
+    @media (min-width: 900px) { .showcase-grid { grid-template-columns: 1fr 1.16fr 1fr; align-items: stretch; } }
+
+    .show-card {
+      position: relative; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 10px 10px 16px; transition: border-color 0.2s, transform 0.2s;
+    }
+    .show-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .show-card.featured {
+      border-color: rgba(34, 96, 255, 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(34, 96, 255, 0.14);
+    }
+
+    .ribbon {
+      position: absolute; top: -11px; right: 16px; z-index: 5;
+      background: linear-gradient(90deg, #2260ff, #4f86ff); color: #fff;
+      font-family: var(--font-display); font-weight: 800; font-size: 11px; letter-spacing: 0.06em;
+      padding: 5px 12px; border-radius: 8px; transform: rotate(3deg);
+      box-shadow: 0 8px 20px var(--blue-glow);
+    }
+
+    .show-media {
+      position: relative; border-radius: 12px; overflow: hidden; background: #000;
+      aspect-ratio: 16 / 10; cursor: pointer;
+    }
+    .show-media video { width: 100%; height: 100%; object-fit: cover; }
+    .show-media-badge {
+      position: absolute; left: 10px; top: 10px; z-index: 3;
+      padding: 4px 9px; border-radius: 6px; background: rgba(4, 4, 6, 0.78);
+      border: 1px solid rgba(255,255,255,0.14); backdrop-filter: blur(8px);
+      font-family: var(--font-mono); font-size: 10px; color: #fff; letter-spacing: 0.04em;
+    }
+    .show-sound {
+      position: absolute; right: 10px; bottom: 10px; z-index: 3;
+      padding: 6px 10px; border-radius: 999px; background: rgba(4, 4, 6, 0.8);
+      border: 1px solid rgba(255,255,255,0.18); backdrop-filter: blur(8px);
+      font-family: var(--font-mono); font-size: 10.5px; color: #fff;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .show-sound:hover { background: var(--blue); border-color: var(--blue-bright); }
+    .show-more-pill {
+      position: absolute; inset: 0; display: grid; place-items: center;
+      background: linear-gradient(180deg, rgba(4,4,6,0.15), rgba(4,4,6,0.58));
+      z-index: 2; pointer-events: none;
+    }
+    .show-more-pill span {
+      pointer-events: auto;
+      padding: 10px 18px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92); color: #050508;
+      font-weight: 700; font-size: 13px; box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+      transition: transform 0.15s;
+    }
+    .show-card:hover .show-more-pill span { transform: scale(1.04); }
+
+    .show-info { padding: 14px 6px 0; }
+    .show-info h3 {
+      font-family: var(--font-display); font-weight: 800; font-size: 15px;
+      letter-spacing: 0.02em; text-transform: uppercase; color: var(--white); margin-bottom: 4px;
+    }
+    .show-info p { font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+    /* Hero Center Statement */
+    .hero-center { text-align: center; max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    .members-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      font-size: 12.5px; color: var(--text); font-weight: 500;
+    }
+    .members-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+    .hero-sub {
+      max-width: 600px; margin: 20px auto 30px; font-size: clamp(15.5px, 2vw, 18px); color: var(--muted);
+    }
+    .hero-micro { font-size: 12.5px; color: var(--muted); margin-top: 14px; }
+
+    /* Cascading animated chevrons (useprocess.xyz) */
+    .chevrons-wrap { margin-top: 52px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .chevrons-label { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--white); letter-spacing: -0.02em; }
+    .chevrons { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    .chevrons span {
+      display: block; width: 16px; height: 16px; border-right: 2.5px solid var(--blue-bright); border-bottom: 2.5px solid var(--blue-bright);
+      transform: rotate(45deg); opacity: 0.25; animation: chevPulse 1.6s infinite;
+    }
+    .chevrons span:nth-child(2) { animation-delay: 0.22s; }
+    .chevrons span:nth-child(3) { animation-delay: 0.44s; }
+    @keyframes chevPulse { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+
+    /* ============================================================
+       SECTIONS BASE
+       ============================================================ */
+    section { padding: 84px 0; position: relative; z-index: 1; }
+    .sec-divider { border-top: 1px solid var(--border); }
+    .sec-head { text-align: center; max-width: 780px; margin: 0 auto 48px; }
+    .sec-eyebrow {
+      display: inline-block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--blue-text); margin-bottom: 14px;
+    }
+    .sec-sub { margin-top: 16px; font-size: 16px; color: var(--muted); }
+
+    /* ============================================================
+       INFINITE MARQUEE WALL OF REAL WHATSAPP PROOFS (useprocess.xyz)
+       ============================================================ */
+    .proof-section { overflow: hidden; padding: 92px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: radial-gradient(700px 300px at 50% 0%, rgba(34,96,255,0.09), transparent 70%); }
+    .marquee-outer {
+      position: relative; width: 100%; overflow: hidden; margin-top: 44px;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    }
+    .marquee-track {
+      display: flex; gap: 18px; width: max-content;
+      animation: marqueeScroll 42s linear infinite;
+    }
+    .marquee-outer:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .proof-card {
+      width: 340px; flex-shrink: 0;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+    }
+    /* Authentic Dark WhatsApp Message Snippet */
+    .wa-box {
+      background: var(--wa-bg); border: 1px solid rgba(255,255,255,0.07); border-radius: 12px;
+      padding: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; line-height: 1.4;
+    }
+    .wa-bubble {
+      max-width: 92%; padding: 8px 11px; border-radius: 10px; position: relative; color: #e9edef;
+    }
+    .wa-bubble.in { background: var(--wa-in); align-self: flex-start; border-top-left-radius: 2px; }
+    .wa-bubble.out { background: var(--wa-out); align-self: flex-end; border-top-right-radius: 2px; }
+    .wa-hl { background: rgba(250, 204, 21, 0.22); color: #fde047; padding: 1px 4px; border-radius: 3px; font-weight: 600; }
+    .wa-time { display: block; text-align: right; font-size: 10px; color: rgba(255,255,255,0.7); margin-top: 3px; font-family: var(--font-mono); }
+    .wa-vid-thumb {
+      height: 82px; border-radius: 8px; background: linear-gradient(135deg, #4b1212, #180808);
+      display: grid; place-items: center; margin-bottom: 6px; border: 1px solid rgba(255,255,255,0.1);
+      position: relative;
+    }
+    .wa-vid-thumb span { width: 32px; height: 32px; border-radius: 50%; background: rgba(0,0,0,0.6); display: grid; place-items: center; font-size: 12px; color: #fff; }
+    .wa-vid-thumb small { position: absolute; left: 8px; bottom: 5px; font-size: 9.5px; color: rgba(255,255,255,0.75); font-family: var(--font-mono); }
+
+    /* Trustpilot-style 5 green star squares */
+    .stars { display: inline-flex; gap: 3px; }
+    .stars i {
+      width: 20px; height: 20px; border-radius: 3px; background: var(--green);
+      display: grid; place-items: center; font-style: normal; color: #fff; font-size: 12px;
+    }
+    .proof-quote { font-size: 14.5px; font-weight: 600; color: var(--white); line-height: 1.45; }
+    .proof-author { font-size: 12.5px; color: var(--muted); }
+    .proof-author strong { display: block; color: var(--text); font-weight: 600; }
+
+    /* ============================================================
+       BENTO OFFER STACK & VIDEO GALLERY
+       ============================================================ */
+    .bento-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 860px) { .bento-3 { grid-template-columns: repeat(3, 1fr); } }
+
+    .bento-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .bento-2 { grid-template-columns: repeat(2, 1fr); } }
+
+    .bento-4 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 768px) { .bento-4 { grid-template-columns: repeat(4, 1fr); } }
+
+    .glass-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 26px 24px; position: relative; overflow: hidden;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .glass-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .glass-card.highlight {
+      border-color: rgba(34, 96, 255, 0.45);
+      background: linear-gradient(180deg, rgba(34, 96, 255, 0.09) 0%, var(--surface) 55%);
+    }
+
+    .card-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: var(--font-mono); font-size: 11px; color: var(--blue-text);
+      padding: 4px 10px; border-radius: 6px; background: rgba(34, 96, 255, 0.12);
+      border: 1px solid rgba(34, 96, 255, 0.28); margin-bottom: 14px;
+    }
+    .glass-card h3 { font-family: var(--font-display); font-weight: 800; font-size: 21px; color: var(--white); letter-spacing: -0.02em; margin-bottom: 10px; }
+    .glass-card p { font-size: 14.5px; color: var(--muted); }
+    .card-val { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-bottom: 12px; display: block; }
+    .check-list { list-style: none; margin-top: 16px; display: grid; gap: 10px; }
+    .check-list li { display: flex; gap: 10px; font-size: 14px; color: var(--text); align-items: flex-start; }
+    .check-list li::before { content: "✓"; color: var(--green); font-weight: 700; flex-shrink: 0; }
+    .cross-list li::before { content: "✕"; color: var(--red); }
+
+    /* Full Video Gallery Cards */
+    .vid-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
+      transition: border-color 0.2s;
+    }
+    .vid-card:hover { border-color: rgba(34,96,255,0.45); }
+    .vid-box { position: relative; aspect-ratio: 16 / 9; background: #000; cursor: pointer; }
+    .vid-box video { width: 100%; height: 100%; object-fit: cover; }
+    .vid-play {
+      position: absolute; inset: 0; display: grid; place-items: center;
+      background: rgba(4, 4, 6, 0.34); transition: opacity 0.2s;
+    }
+    .vid-box.playing .vid-play { opacity: 0; pointer-events: none; }
+    .vid-play-btn {
+      width: 60px; height: 60px; border-radius: 50%;
+      background: rgba(34, 96, 255, 0.92); color: #fff; font-size: 18px;
+      display: grid; place-items: center; box-shadow: 0 10px 30px var(--blue-glow);
+      transition: transform 0.15s;
+    }
+    .vid-box:hover .vid-play-btn { transform: scale(1.08); }
+    .vid-foot { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-top: 1px solid var(--border); }
+    .vid-foot strong { color: var(--white); font-size: 15px; }
+    .vid-foot span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+
+    /* Site IA Pro — 5 Live Phone Mockups Showcase (clean bezel crop, zero outer background) */
+    .sites-grid {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;
+    }
+    .site-card {
+      width: calc(50% - 9px);
+      background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+      padding: 14px 14px 18px; display: flex; flex-direction: column; gap: 14px;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    @media (min-width: 768px) { .site-card { width: calc(33.333% - 12px); } }
+    @media (min-width: 1100px) { .site-card { width: calc(20% - 15px); } }
+    .site-card:hover {
+      transform: translateY(-5px); border-color: rgba(34, 96, 255, 0.5);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65), 0 0 36px rgba(34, 96, 255, 0.14);
+    }
+    .site-shot {
+      position: relative; border-radius: 30px; overflow: hidden; background: #050507;
+      aspect-ratio: 9 / 18.8;
+      border: 2px solid rgba(255,255,255,0.12);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    }
+    .site-shot img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center;
+      transform: scale(1.08);
+      transition: transform 0.35s ease;
+    }
+    .site-card:hover .site-shot img { transform: scale(1.11); }
+    .site-info { display: flex; flex-direction: column; gap: 6px; padding: 0 4px; }
+    .site-cat { font-family: var(--font-mono); font-size: 10.5px; color: var(--blue-text); letter-spacing: 0.05em; text-transform: uppercase; }
+    .site-name { font-family: var(--font-display); font-weight: 800; font-size: 16px; color: var(--white); line-height: 1.2; }
+    .site-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; margin-top: 6px;
+      padding: 8px 12px; border-radius: 9px;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border-strong);
+      font-size: 12.5px; font-weight: 600; color: var(--white);
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .site-card:hover .site-link { background: var(--blue); border-color: var(--blue-bright); }
+    .meta-proof {
+      margin-top: 28px; text-align: center;
+      padding: 16px 20px; border-radius: 14px;
+      background: linear-gradient(90deg, rgba(34,96,255,0.08), rgba(0,182,122,0.08));
+      border: 1px solid var(--border-strong); font-size: 14px; color: var(--text);
+    }
+    .meta-proof strong { color: var(--white); }
+
+    /* ROI Big Numbers */
+    .roi-num {
+      font-family: var(--font-display); font-weight: 900; font-size: 36px; line-height: 1;
+      background: linear-gradient(180deg, #ffffff 20%, #7da4ff 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin: 8px 0 10px;
+    }
+
+    /* ============================================================
+       PRICING / RECEIPT CARD (Grand Slam Stack)
+       ============================================================ */
+    .pricing-shell {
+      max-width: 780px; margin: 0 auto;
+      background: linear-gradient(180deg, rgba(34, 96, 255, 0.12) 0%, var(--surface) 38%);
+      border: 1px solid rgba(34, 96, 255, 0.5); border-radius: 24px;
+      padding: 40px 24px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.78), 0 0 60px rgba(34, 96, 255, 0.16);
+    }
+    @media (min-width: 768px) { .pricing-shell { padding: 48px 44px; } }
+    .receipt { list-style: none; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 20px 0; margin: 24px 0; display: grid; gap: 12px; }
+    .receipt li { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; }
+    .receipt li span:last-child { font-family: var(--font-mono); color: var(--white); white-space: nowrap; }
+    .receipt li.total { padding-top: 14px; border-top: 1px dashed var(--border-strong); font-weight: 700; color: var(--white); }
+    .receipt li.total span:last-child { color: var(--muted); text-decoration: line-through; }
+
+    .price-display { text-align: center; margin: 26px 0; }
+    .price-big { font-family: var(--font-display); font-weight: 900; font-size: clamp(44px, 7vw, 64px); line-height: 1; color: var(--white); letter-spacing: -0.03em; }
+    .price-big span { color: var(--blue-text); }
+
+    .scarcity-box {
+      background: rgba(4, 4, 6, 0.65); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin: 22px 0 26px;
+    }
+    .scarcity-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: var(--font-mono); font-size: 11px; margin-bottom: 10px; }
+    .scarcity-head strong { color: var(--blue-text); }
+    .bar-bg { height: 7px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; }
+    .bar-fill { height: 100%; width: 73%; background: linear-gradient(90deg, #2260ff, #60a5fa); border-radius: 999px; }
+
+    .pay-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
+    .pay-chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12.5px; font-weight: 600; color: var(--white);
+      padding: 5px 12px 5px 5px; border-radius: 10px; background: rgba(255,255,255,0.05); border: 1px solid var(--border-strong);
+    }
+    .pay-ico {
+      min-width: 26px; height: 26px; padding: 0 5px; border-radius: 7px; flex-shrink: 0;
+      display: grid; place-items: center;
+      font-family: var(--font-display); font-weight: 900; font-size: 11px; line-height: 1; color: #fff; letter-spacing: -0.02em;
+    }
+
+    /* Guarantee Cards */
+    .guar-card {
+      background: linear-gradient(180deg, var(--green-soft), var(--surface) 60%);
+      border: 1px solid rgba(0, 182, 122, 0.35); border-radius: 18px; padding: 28px 24px;
+    }
+    .guar-pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--green); margin-bottom: 12px; }
+
+    /* FAQ */
+    .faq-wrap { max-width: 780px; margin: 0 auto; display: grid; gap: 10px; }
+    details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; transition: border-color 0.15s; }
+    details[open] { border-color: rgba(34, 96, 255, 0.45); background: var(--surface-2); }
+    summary { list-style: none; cursor: pointer; font-weight: 600; color: var(--white); font-size: 15.5px; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font-family: var(--font-mono); font-size: 20px; color: var(--blue-text); }
+    details[open] summary::after { content: "−"; }
+    details p { margin-top: 12px; font-size: 14.5px; color: var(--text); }
+
+    /* WhatsApp Recovery */
+    .wa-recovery {
+      max-width: 780px; margin: 36px auto 0;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .btn-wa {
+      display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px;
+      background: var(--green-soft); border: 1px solid rgba(0, 182, 122, 0.42);
+      color: #34d399; font-weight: 600; font-size: 14px; transition: background 0.15s;
+    }
+    .btn-wa:hover { background: rgba(0, 182, 122, 0.22); }
+
+    /* Multi-Column Studio Footer (useprocess.xyz style) */
+    footer { border-top: 1px solid var(--border); padding: 64px 0 36px; font-size: 13.5px; color: var(--muted); background: #030305; }
+    .foot-grid {
+      display: grid; grid-template-columns: 1fr; gap: 36px; margin-bottom: 48px;
+    }
+    @media (min-width: 768px) { .foot-grid { grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 28px; } }
+    .foot-brand p { margin-top: 14px; font-size: 13.5px; color: var(--text); max-width: 240px; line-height: 1.5; }
+    .foot-col h4 {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--white); margin-bottom: 14px;
+    }
+    .foot-col ul { list-style: none; display: grid; gap: 9px; }
+    .foot-col a { color: var(--muted); transition: color 0.15s; }
+    .foot-col a:hover { color: var(--white); }
+    .foot-bottom {
+      padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      font-size: 12.5px;
+    }
+    .foot-lang {
+      padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: rgba(255,255,255,0.02); color: var(--text); font-size: 12px;
+    }
+
+    /* Mobile Sticky CTA */
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+      background: rgba(4, 4, 6, 0.92); backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border); padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <!-- NAVBAR (pixel-clean useprocess.xyz style) -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="#" class="nav-logo">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="13" height="13" rx="3.5" fill="#fff"/>
+            <path d="M5.5 11V5h3.2c1.2 0 2 .7 2 1.8 0 1.1-.8 1.8-2 1.8H7.1V11H5.5Z" fill="#040406"/>
+          </svg>
+          <span>ACCUEIL</span>
+        </a>
+        <div class="nav-links">
+          <a href="#realisations">VIDÉOS</a>
+          <span class="nav-sep">·</span>
+          <a href="#sites">SITES IA</a>
+          <span class="nav-sep">·</span>
+          <a href="#resultats">RÉSULTATS</a>
+          <span class="nav-sep">·</span>
+          <a href="#programme">PROGRAMME</a>
+          <span class="nav-sep">·</span>
+          <a href="#garanties">GARANTIES</a>
+          <span class="nav-sep">·</span>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="#tarif" class="nav-tarif">
+          <span class="nav-tarif-badge">-15 000 F</span>
+          TARIFS
+        </a>
+        <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="nav-start js-checkout">
+          Commencer
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ABOVE THE FOLD: LIVE 3-VIDEO SHOWCASE + MASSIVE METALLIC HERO -->
+  <header class="hero-wrap">
+    <div class="dot-grid" aria-hidden="true"></div>
+    <!-- 3-Card Live Video Strip (immediately visible on load) -->
+    <div class="showcase-grid">
+      <!-- Card 1 -->
+      <div class="show-card show-side">
+        <div class="show-media" data-preview>
+          <span class="show-media-badge">PUB CLIENT · 16:9</span>
+          <video muted loop playsinline preload="none" data-desktop-autoplay poster="media/video2.jpg">
+            <source src="media/video2.mp4" type="video/mp4">
+          </video>
+          <button class="show-sound" type="button">🔇 Son</button>
+        </div>
+        <div class="show-info">
+          <h3>Abib Digit · Motion IA</h3>
+          <p>Pub animée niveau studio générée via Claude sans After Effects.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 (Center Featured with tilted ribbon) -->
+      <div class="show-card featured">
+        <span class="ribbon">BEST-FORMAT</span>
+        <div class="show-media" data-preview>
+          <span class="show-media-badge">STUDIO IA · DÉMO LIVE</span>
+          <video autoplay muted loop playsinline poster="media/djobdici.jpg">
+            <source src="media/djobdici.mp4" type="video/mp4">
+          </video>
+          <button class="show-sound" type="button">🔇 Activer le son</button>
+        </div>
+        <div class="show-info">
+          <h3>Motion Design Pro + 41 Skills</h3>
+          <p>Tu expliques ton projet à Claude, il fabrique ta pub en 16:9 et 9:16.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 (More videos trigger) -->
+      <div class="show-card show-side">
+        <div class="show-media">
+          <span class="show-media-badge">TIKTOK / REELS · 9:16</span>
+          <video muted loop playsinline preload="none" data-desktop-autoplay poster="media/video1.jpg">
+            <source src="media/video1.mp4" type="video/mp4">
+          </video>
+          <a href="#realisations" class="show-more-pill">
+            <span>Voir les 4 vidéos →</span>
+          </a>
+        </div>
+        <div class="show-info">
+          <h3>Formats Courts &amp; Sites Pro</h3>
+          <p>Reels, TikTok, statuts WhatsApp et sites web livrés en 7 jours.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Metallic Headline + Split-Pill CTA -->
+    <div class="hero-center">
+      <div class="members-pill">
+        <span class="members-dot"></span>
+        <span>24+ élèves déjà formés · Offre limitée aux 30 premiers</span>
+      </div>
+
+      <h1 class="display-title">
+        TES PUBS, TON SITE &amp; TES TEXTES<br>FAITS AVEC L'IA EN 7 JOURS
+      </h1>
+
+      <p class="hero-sub">
+        <strong style="color: var(--white);">Et tes clients te demandent qui a fait ça.</strong> 3 formations en français, 41 Skills Claude et 4 bonus pour sortir ta 1re pub animée et ton 1er site pro cette semaine — pour ton business ou pour des clients qui te paient dès 25 000 FCFA.
+      </p>
+
+      <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout">
+        <span>Rejoindre + obtenir le Pack</span>
+        <span class="cta-price-pill">
+          <s>39 900 F</s>
+          <strong>24 900 FCFA</strong>
+        </span>
+      </a>
+
+      <p class="hero-micro">Paiement unique · Mobile Money &amp; Carte · Garantie remboursé 7 jours</p>
+
+      <div class="chevrons-wrap">
+        <span class="chevrons-label">Deviens le prochain</span>
+        <div class="chevrons" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         WALL OF REAL WHATSAPP STUDENT PROOFS (useprocess.xyz Marquee)
+         ============================================================ -->
+    <section id="resultats" class="proof-section">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom: 24px;">
+          <h2 class="display-title">
+            PENDANT QUE TU RÉFLÉCHIS,<br>LEURS PUBS SONT EN LIGNE
+          </h2>
+          <p class="sec-sub">
+            De vrais messages WhatsApp envoyés par nos élèves après avoir installé leur studio avec la méthode du Pack.
+          </p>
+          <div style="margin-top: 26px;">
+            <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout">
+              <span>Rejoindre + obtenir le Pack</span>
+              <span class="cta-price-pill">
+                <s>39 900 F</s>
+                <strong>24 900 FCFA</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Smooth Marquee (duplicated track for seamless loop) -->
+      <div class="marquee-outer">
+        <div class="marquee-track">
+          <!-- SET 1 -->
+          <article class="proof-card">
+            <div class="wa-box">
+              <div class="wa-bubble in">
+                <div class="wa-vid-thumb"><span>▶</span><small>HD 0:30</small></div>
+                <span class="wa-hl">C'est ma première vidéo motion sans abonnement elevenlabs d'abord</span>
+                <span class="wa-time">00:25</span>
+              </div>
+              <div class="wa-bubble out">
+                Vous pouvez l'envoyer dans le groupe
+                <span class="wa-time">00:31 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                C'est fait
+                <span class="wa-time">02:37</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars" aria-label="5 sur 5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Première vidéo motion sortie dès le début, sans même attendre d'abonnement voix. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Message WhatsApp · Motion Design Pro</div>
+            </div>
+          </article>
+
+          <article class="proof-card">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                Bonsoir Mr, c'est bon ?
+                <span class="wa-time">13:55 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                <span class="wa-hl">J'ai réussi à faire une démo sans mettre un prompte.</span> J'ai laissé Claude me proposer un prompte
+                <span class="wa-time">13:58</span>
+              </div>
+              <div class="wa-bubble in">
+                ElevenLabs oui
+                <span class="wa-time">14:02</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars" aria-label="5 sur 5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Démo réussie sans même écrire de prompt complexe : Claude guide tout étape par étape. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Message WhatsApp · Motion Design Pro</div>
+            </div>
+          </article>
+
+          <article class="proof-card">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                J'espère que vous êtes satisfait de votre achat
+                <span class="wa-time">15:07 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                Contrairement à l'autre achat<br>
+                <span class="wa-hl">Je suis satisfait</span><br>
+                Même si, il y a beaucoup à apprendre
+                <span class="wa-time">16:44</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars" aria-label="5 sur 5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Contrairement aux autres formations achetées avant, ici le contenu est concret et exploitable. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Retour direct WhatsApp</div>
+            </div>
+          </article>
+
+          <article class="proof-card">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                Projets réels livrés avec cette exacte méthode :
+                <span class="wa-time">Studio IA</span>
+              </div>
+              <div class="wa-bubble in">
+                <span class="wa-hl">Abib Digit · AmanaTa · Nexcellus · Noura Beauty</span> — pubs 16:9, 9:16 et site pro en ligne.
+                <span class="wa-time">Vérifié</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars" aria-label="5 sur 5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« La même méthode appliquée à de vraies marques d'Afrique de l'Ouest, prête à reproduire. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Preuves terrain</strong>4 marques réelles démontrées</div>
+            </div>
+          </article>
+
+          <!-- SET 2 (duplicate for seamless infinite scroll) -->
+          <article class="proof-card" aria-hidden="true">
+            <div class="wa-box">
+              <div class="wa-bubble in">
+                <div class="wa-vid-thumb"><span>▶</span><small>HD 0:30</small></div>
+                <span class="wa-hl">C'est ma première vidéo motion sans abonnement elevenlabs d'abord</span>
+                <span class="wa-time">00:25</span>
+              </div>
+              <div class="wa-bubble out">
+                Vous pouvez l'envoyer dans le groupe
+                <span class="wa-time">00:31 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                C'est fait
+                <span class="wa-time">02:37</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Première vidéo motion sortie dès le début, sans même attendre d'abonnement voix. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Message WhatsApp · Motion Design Pro</div>
+            </div>
+          </article>
+
+          <article class="proof-card" aria-hidden="true">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                Bonsoir Mr, c'est bon ?
+                <span class="wa-time">13:55 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                <span class="wa-hl">J'ai réussi à faire une démo sans mettre un prompte.</span> J'ai laissé Claude me proposer un prompte
+                <span class="wa-time">13:58</span>
+              </div>
+              <div class="wa-bubble in">
+                ElevenLabs oui
+                <span class="wa-time">14:02</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Démo réussie sans même écrire de prompt complexe : Claude guide tout étape par étape. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Message WhatsApp · Motion Design Pro</div>
+            </div>
+          </article>
+
+          <article class="proof-card" aria-hidden="true">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                J'espère que vous êtes satisfait de votre achat
+                <span class="wa-time">15:07 ✓✓</span>
+              </div>
+              <div class="wa-bubble in">
+                Contrairement à l'autre achat<br>
+                <span class="wa-hl">Je suis satisfait</span><br>
+                Même si, il y a beaucoup à apprendre
+                <span class="wa-time">16:44</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« Contrairement aux autres formations achetées avant, ici le contenu est concret et exploitable. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Élève vérifié</strong>Retour direct WhatsApp</div>
+            </div>
+          </article>
+
+          <article class="proof-card" aria-hidden="true">
+            <div class="wa-box">
+              <div class="wa-bubble out">
+                Projets réels livrés avec cette exacte méthode :
+                <span class="wa-time">Studio IA</span>
+              </div>
+              <div class="wa-bubble in">
+                <span class="wa-hl">Abib Digit · AmanaTa · Nexcellus · Noura Beauty</span> — pubs 16:9, 9:16 et site pro en ligne.
+                <span class="wa-time">Vérifié</span>
+              </div>
+            </div>
+            <div>
+              <div class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+              <p class="proof-quote" style="margin-top: 10px;">« La même méthode appliquée à de vraies marques d'Afrique de l'Ouest, prête à reproduire. »</p>
+              <div class="proof-author" style="margin-top: 8px;"><strong>Preuves terrain</strong>4 marques réelles démontrées</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HORMOZI PAIN IS THE PITCH + VALUE EQUATION (Plus vite / Plus facile / Plus sûr)
+         ============================================================ -->
+    <section class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">LE VRAI PROBLÈME · POURQUOI TU PERDS DES CLIENTS</span>
+          <h2 class="display-title">TU PAIES POUR CHAQUE PUB,<br>OU TU RESTES INVISIBLE ?</h2>
+          <p class="sec-sub">
+            Un studio te demande <strong style="color: var(--white);">25 000 FCFA</strong> pour une seule pub animée. Une agence demande bien plus pour un site. Alors tu publies une photo avec un texte écrit à la va-vite, et tu regardes tes concurrents passer devant toi avec des vidéos propres.
+          </p>
+        </div>
+
+        <div class="bento-2" style="margin-bottom: 24px;">
+          <div class="glass-card">
+            <span class="card-tag" style="color: var(--red); background: rgba(255,59,78,0.1); border-color: rgba(255,59,78,0.28);">CE QUE TU SUBIS AUJOURD'HUI</span>
+            <h3>Tu as peut-être déjà essayé l'IA seul…</h3>
+            <p style="color: var(--text);">Tu as eu des réponses fades, tu as refermé l'appli et tu t'es dit que c'était trop technique pour toi.</p>
+            <ul class="check-list cross-list">
+              <li>Tu repaies 25 000 F+ à chaque nouvelle promo ou tu restes bloqué sur des visuels amateurs.</li>
+              <li>Tu attends un prestataire pendant des jours pour la moindre modification.</li>
+              <li>Il te manquait la méthode dans le bon ordre, avec les bons Skills et les bons prompts FCFA.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card highlight">
+            <span class="card-tag" style="color: var(--green); background: var(--green-soft); border-color: rgba(0,182,122,0.3);">CE QUE LE PACK CHANGE POUR TOI</span>
+            <h3>L'Équation de Valeur appliquée à ton business</h3>
+            <ul class="check-list">
+              <li><span><strong style="color: var(--white);">Plus vite :</strong> ta 1re vidéo animée et ta 1re page pro dans la semaine grâce au plan jour par jour.</span></li>
+              <li><span><strong style="color: var(--white);">Plus facile :</strong> tu n'apprends ni à animer ni à coder. Tu diriges Claude, qui anime, écrit et construit pour toi.</span></li>
+              <li><span><strong style="color: var(--white);">Plus sûr :</strong> la même méthode a servi pour de vraies marques d'Afrique de l'Ouest (Abib Digit, AmanaTa, Nexcellus, Wongari) et 24+ élèves ont déjà suivi Motion Design Pro.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FULL VIDEO GALLERY (Click to play with sound)
+         ============================================================ -->
+    <section id="realisations" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">SHOWING &gt; TELLING · DÉMOS COMPLÈTES</span>
+          <h2 class="display-title">REGARDE D'ABORD LE RÉSULTAT</h2>
+          <p class="sec-sub">Clique sur n'importe quelle vidéo pour l'écouter avec le son. Toutes ont été produites avec la méthode enseignée dans le Pack.</p>
+        </div>
+
+        <div class="bento-2">
+          <div class="vid-card">
+            <div class="vid-box" data-video-card>
+              <video playsinline preload="metadata" poster="media/video4.jpg">
+                <source src="media/video4.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Nexcellus</strong><span>PUB ANIMÉE · 16:9</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box" data-video-card>
+              <video playsinline preload="metadata" poster="media/video2.jpg">
+                <source src="media/video2.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Abib Digit</strong><span>PROJET MARQUE · 16:9</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box" data-video-card>
+              <video playsinline preload="metadata" poster="media/video3.jpg">
+                <source src="media/video3.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>AmanaTa</strong><span>PUB CLIENT · 16:9</span></div>
+          </div>
+
+          <div class="vid-card">
+            <div class="vid-box" data-video-card>
+              <video playsinline preload="metadata" poster="media/video1.jpg">
+                <source src="media/video1.mp4" type="video/mp4">
+              </video>
+              <div class="vid-play"><span class="vid-play-btn">▶</span></div>
+            </div>
+            <div class="vid-foot"><strong>Créer du contenu</strong><span>TIKTOK / REELS / WHATSAPP · 9:16</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LIVE WEBSITES SHOWCASE (Site IA Pro Proof + Interactive Tabs)
+         ============================================================ -->
+    <section id="sites" class="sec-divider" style="overflow: hidden;">
+      <div class="dot-grid" aria-hidden="true" style="opacity: 0.35;"></div>
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom: 28px;">
+          <span class="sec-eyebrow">SITE IA PRO · SITES EN LIGNE CLIQUABLES</span>
+          <h2 class="display-title">ET VOILÀ LES SITES QUE TU VAS CRÉER</h2>
+          <p class="sec-sub">Cliniques, boutiques tech, e-commerce, restaurants : des sites rapides, en HTTPS, avec bouton WhatsApp intégré — cliquables en direct.</p>
+        </div>
+
+        <div style="text-align: center;">
+          <div class="seg-tabs" role="tablist" aria-label="Filtrer les sites par catégorie">
+            <button class="seg-tab active" type="button" data-filter="all">Tous (5)</button>
+            <button class="seg-tab" type="button" data-filter="sante">Santé &amp; Cliniques</button>
+            <button class="seg-tab" type="button" data-filter="commerce">E-commerce &amp; Tech</button>
+            <button class="seg-tab" type="button" data-filter="resto">Restaurant</button>
+          </div>
+        </div>
+
+        <div class="sites-grid">
+          <article class="site-card" data-cat="sante">
+            <div class="site-shot">
+              <img src="media/site-wongari.jpg" alt="Site Polyclinique Médicale Wongari Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">SANTÉ · CLINIQUE</span>
+              <div class="site-name">Polyclinique Wongari</div>
+              <a class="site-link" href="https://wongari-excellence-m-dicale.vercel.app/" target="_blank" rel="noopener">Voir le site en direct ↗</a>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="commerce">
+            <div class="site-shot">
+              <img src="media/site-applehousse.jpg" alt="Site e-commerce Apple Housse Pro Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">BOUTIQUE · TECH</span>
+              <div class="site-name">Apple Housse Pro</div>
+              <a class="site-link" href="https://apple-housse-pro.vercel.app/" target="_blank" rel="noopener">Voir le site en direct ↗</a>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="sante">
+            <div class="site-shot">
+              <img src="media/site-sahelsante.jpg" alt="Site Sahel Santé Polyclinique Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">MÉDICAL · PREMIUM</span>
+              <div class="site-name">Sahel Santé</div>
+              <a class="site-link" href="https://naija-health-hub.vercel.app/" target="_blank" rel="noopener">Voir le site en direct ↗</a>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="resto">
+            <div class="site-shot">
+              <img src="media/site-legourmet.jpg" alt="Site Le Gourmet Restaurant Niamey avec commande WhatsApp" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">RESTAURANT · WHATSAPP</span>
+              <div class="site-name">Le Gourmet Niamey</div>
+              <a class="site-link" href="https://le-gourment-restaurant.vercel.app/" target="_blank" rel="noopener">Voir le site en direct ↗</a>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="commerce">
+            <div class="site-shot">
+              <img src="media/site-niameymarket.jpg" alt="Boutique e-commerce Niamey Market avec commande WhatsApp" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">E-COMMERCE · FCFA</span>
+              <div class="site-name">Niamey Market</div>
+              <a class="site-link" href="https://onlineshop-virid-tau.vercel.app/" target="_blank" rel="noopener">Voir le site en direct ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="meta-proof">
+          💡 <strong>Preuve en direct :</strong> même cette page de vente que tu es en train de consulter a été construite avec la méthode du Pack — sans agence et sans coder à la main.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7-DAY TIMELINE + ROI MATH
+         ============================================================ -->
+    <section class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">PARCOURS GUIDÉ J1 → J7</span>
+          <h2 class="display-title">TA 1RE PUB &amp; TON SITE EN 7 JOURS</h2>
+          <p class="sec-sub">Pas de théorie interminable. Une tâche précise par jour pour passer de zéro à tes premières réalisations publiées.</p>
+        </div>
+
+        <div class="bento-4" style="margin-bottom: 36px;">
+          <div class="glass-card">
+            <span class="card-tag">JOUR 01</span>
+            <h3>Studio installé</h3>
+            <p>Tu colles 1 seul message dans Claude. Il installe tes 41 Skills et ton studio Motion automatiquement.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">JOURS 02–03</span>
+            <h3>Ta 1re pub animée</h3>
+            <p>Tu réponds aux questions de Claude, tu valides le script et tu exportes ta pub en 16:9 &amp; 9:16.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">JOURS 04–05</span>
+            <h3>Ton site pro en ligne</h3>
+            <p>Tu crées et déploies ton site en HTTPS avec bouton WhatsApp prêt à encaisser tes commandes.</p>
+          </div>
+          <div class="glass-card highlight">
+            <span class="card-tag">JOURS 06–07</span>
+            <h3>1re offre &amp; clients</h3>
+            <p>Tu publies ta pub ou tu envoies tes premiers devis (25 000 F+) grâce au Kit Premiers Clients.</p>
+          </div>
+        </div>
+
+        <!-- Instant ROI strip -->
+        <div class="bento-3">
+          <div class="glass-card">
+            <span class="card-val">POUR TON BUSINESS</span>
+            <div class="roi-num">0 F / pub</div>
+            <p>Arrête de payer 25 000 F à un studio à chaque promo. Tu sors toutes tes vidéos toi-même en 1 heure.</p>
+          </div>
+          <div class="glass-card highlight">
+            <span class="card-val">1 SEULE PUB VENDUE</span>
+            <div class="roi-num">25 000 F</div>
+            <p>Une seule prestation vendue à une boutique locale rembourse déjà 100 % de ton investissement dans le Pack.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-val">4 CLIENTS / MOIS</span>
+            <div class="roi-num">150 000 F+</div>
+            <p>Combine pubs animées (25k F+) et sites vitrines (15k–35k F) avec les devis et scripts WhatsApp inclus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GRAND SLAM OFFER STACK (3 FORMATIONS + 4 BONUS)
+         ============================================================ -->
+    <section id="programme" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">LE SYSTÈME COMPLET · VALEUR 52 248 FCFA</span>
+          <h2 class="display-title">3 FORMATIONS + 4 BONUS INCLUS</h2>
+          <p class="sec-sub">Tout ce qu'il faut pour créer des pubs animées, lancer des sites web pro et écrire des textes qui vendent en FCFA.</p>
+        </div>
+
+        <div class="bento-3" style="margin-bottom: 24px;">
+          <div class="glass-card highlight">
+            <span class="card-tag">FORMATION 01 · VIDÉO</span>
+            <span class="card-val">Valeur séparée : <s>6 750 FCFA</s></span>
+            <h3>Motion Design Pro</h3>
+            <p>Des pubs animées niveau studio sans savoir monter ni toucher à After Effects.</p>
+            <ul class="check-list">
+              <li>Installation du studio en 1 seul message</li>
+              <li>Formats 16:9 &amp; 9:16 (FB, TikTok, Reels, WhatsApp)</li>
+              <li>Voix off FR, haoussa, zarma ou wolof</li>
+              <li>Méthode pour vendre dès 25 000 F la pub</li>
+            </ul>
+          </div>
+
+          <div class="glass-card">
+            <span class="card-tag">FORMATION 02 · WEB</span>
+            <span class="card-val">Valeur séparée : <s>9 999 FCFA</s></span>
+            <h3>Site IA Pro</h3>
+            <p>La méthode en 8 étapes pour mettre un vrai site pro en ligne sur ton nom de domaine.</p>
+            <ul class="check-list">
+              <li>ChatGPT, Claude, Lovable &amp; Claude Code</li>
+              <li>Cas réel complet : Noura Beauty (Niamey)</li>
+              <li>Mise en ligne HTTPS + bouton WhatsApp</li>
+              <li>Grille tarifaire incluse (15 000 à 35 000 F+)</li>
+            </ul>
+          </div>
+
+          <div class="glass-card">
+            <span class="card-tag">FORMATION 03 · SKILLS</span>
+            <span class="card-val">Valeur séparée : <s>10 500 FCFA</s></span>
+            <h3>Claude Masterclass</h3>
+            <p>Des textes qui vendent écrits en quelques minutes, calibrés pour l'Afrique francophone.</p>
+            <ul class="check-list">
+              <li>Méthode CIBLE+ &amp; 154 prompts prêts à coller</li>
+              <li>41 Skills à installer directement dans Claude</li>
+              <li>Scripts pub, posts, devis &amp; réponses clients</li>
+              <li>100 % adapté FCFA, WhatsApp &amp; Mobile Money</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bento-2">
+          <div class="glass-card">
+            <span class="card-tag">🎁 BONUS 01 · VALEUR 5 000 F</span>
+            <h3>Parcours « Ta 1re réalisation en 7 jours »</h3>
+            <p>Une feuille de route claire jour par jour pour ne jamais hésiter sur quoi faire en premier.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">🎁 BONUS 02 · VALEUR 5 000 F</span>
+            <h3>Le Kit Premiers Clients</h3>
+            <p>Questionnaire client, modèle de devis, messages de prospection WhatsApp et grilles tarifaires.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">🎁 BONUS 03 · VALEUR 4 999 F</span>
+            <h3>Pack Premium IA + Système Meta Ads</h3>
+            <p>Guide « Claude Démystifié », 30 prompts bonus et méthode pour lire tes chiffres de pub Facebook.</p>
+          </div>
+          <div class="glass-card highlight">
+            <span class="card-tag">🎁 BONUS 04 · 30 PREMIERS · VALEUR 10 000 F</span>
+            <h3>Mon aide directe WhatsApp + Relecture perso</h3>
+            <p>Je t'aide à installer ton studio si tu bloques, puis je regarde ta 1re vidéo et je te dis exactement quoi corriger.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRICING / HONEST SCARCITY (Grand Slam Stack)
+         ============================================================ -->
+    <section id="tarif" class="sec-divider">
+      <div class="wrap">
+        <div class="pricing-shell">
+          <div style="text-align: center;">
+            <span class="sec-eyebrow">OFFRE DE LANCEMENT · 30 PLACES MAX</span>
+            <h2 class="display-title" style="font-size: clamp(28px, 4.5vw, 44px);">ACCÈS COMPLET AU PACK</h2>
+            <p style="color: var(--muted); font-size: 15px; margin-top: 10px;">Moins cher qu'une seule pub vidéo commandée à un studio.</p>
+          </div>
+
+          <ul class="receipt">
+            <li><span>Motion Design Pro (16:9, 9:16 &amp; voix locales)</span><span>6 750 FCFA</span></li>
+            <li><span>Site IA Pro (8 étapes + cas réel Noura Beauty)</span><span>9 999 FCFA</span></li>
+            <li><span>Claude Masterclass + 41 Skills + 154 Prompts</span><span>10 500 FCFA</span></li>
+            <li><span>4 Bonus d'Action (Parcours 7j, Kit Clients, Meta Ads, Aide WhatsApp)</span><span>24 999 FCFA</span></li>
+            <li class="total"><span>VALEUR TOTALE CUMULÉE</span><span>52 248 FCFA</span></li>
+          </ul>
+
+          <div class="price-display">
+            <div style="font-family: var(--font-mono); font-size: 13px; color: var(--muted); text-decoration: line-through;">Prix après les 30 premiers : 39 900 FCFA</div>
+            <div class="price-big"><span>24 900</span> FCFA</div>
+            <div style="font-size: 14px; color: var(--text); margin-top: 6px;">Paiement unique · Accès immédiat par e-mail · Garantie 7 jours</div>
+          </div>
+
+          <div class="scarcity-box">
+            <div class="scarcity-head">
+              <span>POURQUOI LIMITÉ À 30 PERSONNES ?</span>
+              <strong>39 900 F DÈS LA 31E VENTE</strong>
+            </div>
+            <div class="bar-bg"><div class="bar-fill"></div></div>
+            <p style="font-size: 13px; color: var(--muted); margin-top: 10px;">Je relis personnellement la 1re vidéo de chaque acheteur sur WhatsApp (Bonus 4). Pour garder ce niveau d'accompagnement, ce prix est strictement réservé aux 30 premiers.</p>
+          </div>
+
+          <div style="text-align: center;">
+            <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout" style="width: 100%; padding: 16px 24px; font-size: 16px;">
+              <span>Rejoindre le Pack Créateur IA maintenant</span>
+              <span class="cta-price-pill">
+                <s>39 900 F</s>
+                <strong>24 900 FCFA</strong>
+              </span>
+            </a>
+          </div>
+
+          <div class="pay-row">
+            <span class="pay-chip"><span class="pay-ico" style="background:#1dc8ff;color:#06263d;">W</span>Wave</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#2260ff;" aria-hidden="true"><svg width="13" height="15" viewBox="0 0 13 15" fill="none"><rect x="1" y="0.75" width="11" height="13.5" rx="2.2" stroke="#fff" stroke-width="1.5"/><circle cx="6.5" cy="11.2" r="1" fill="#fff"/></svg></span>Mobile Money</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#ffcb05;color:#111;font-size:9px;">MTN</span>MTN MoMo</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#e40000;">a</span>Airtel Money</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#0067b1;">m</span>Moov Money</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#00a86b;">N</span>MyNITA</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#f39200;">A</span>Amanata</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#7b2cbf;">Z</span>Zamani Cash</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#1a1f71;font-style:italic;font-size:10px;">VISA</span><span class="pay-ico" style="background:#111;" aria-hidden="true"><svg width="20" height="13" viewBox="0 0 20 13"><circle cx="6.5" cy="6.5" r="6" fill="#eb001b"/><circle cx="13.5" cy="6.5" r="6" fill="#f79e1b" fill-opacity="0.9"/></svg></span>Carte bancaire</span>
+            <span class="pay-chip"><span class="pay-ico" style="background:#26a17b;font-size:14px;">₮</span>Crypto (USDT)</span>
+          </div>
+        </div>
+
+        <!-- 4 Steps After Payment (Remove Mobile Money Friction) -->
+        <div style="max-width: 780px; margin: 36px auto 0;">
+          <div style="text-align: center; margin-bottom: 20px;">
+            <span class="sec-eyebrow" style="margin-bottom: 0;">ZÉRO FRICTION · COMMENT ÇA SE PASSE EN 4 ÉTAPES</span>
+          </div>
+          <div class="bento-4">
+            <div class="glass-card" style="padding: 18px 16px;">
+              <span class="card-tag" style="margin-bottom: 10px;">01 · CLIC</span>
+              <p style="font-size: 13.5px; color: var(--text);">Tu cliques sur « Rejoindre le Pack » : la page de paiement sécurisée Chariow s'ouvre.</p>
+            </div>
+            <div class="glass-card" style="padding: 18px 16px;">
+              <span class="card-tag" style="margin-bottom: 10px;">02 · PAIEMENT</span>
+              <p style="font-size: 13.5px; color: var(--text);">Tu paies en 30 secondes par Mobile Money (Wave, Airtel, Moov, MyNITA, Amanata…), carte ou crypto.</p>
+            </div>
+            <div class="glass-card" style="padding: 18px 16px;">
+              <span class="card-tag" style="margin-bottom: 10px;">03 · ACCÈS</span>
+              <p style="font-size: 13.5px; color: var(--text);">Tu reçois immédiatement ton accès par e-mail (vérifie aussi Spams ou Promotions).</p>
+            </div>
+            <div class="glass-card" style="padding: 18px 16px;">
+              <span class="card-tag" style="margin-bottom: 10px;">04 · BONUS</span>
+              <p style="font-size: 13.5px; color: var(--text);">Tu m'écris sur WhatsApp pour activer tes bonus et démarrer ton parcours 7 jours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOUBLE GUARANTEE + FOR WHO
+         ============================================================ -->
+    <section id="garanties" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">INVERSION DU RISQUE · 100 % SÉCURISÉ</span>
+          <h2 class="display-title">DEUX GARANTIES, ZÉRO RISQUE</h2>
+        </div>
+
+        <div class="bento-2" style="margin-bottom: 24px;">
+          <div class="guar-card">
+            <span class="guar-pill">🛡️ GARANTIE 01 · INCONDITIONNELLE</span>
+            <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--white); margin-bottom: 8px;">7 jours pour décider — 100 % remboursé</h3>
+            <p style="font-size: 14.5px; color: var(--text);">Si dans les 7 jours qui suivent ton achat le Pack ne te convient pas, écris-moi simplement sur WhatsApp et je te rembourse tes 24 900 FCFA par Mobile Money.</p>
+          </div>
+
+          <div class="guar-card">
+            <span class="guar-pill">🛡️ GARANTIE 02 · PREMIÈRE RÉALISATION</span>
+            <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--white); margin-bottom: 8px;">Accompagné jusqu'à ta 1re pub ou ta 1re page</h3>
+            <p style="font-size: 14.5px; color: var(--text);">Si tu suis le parcours 7 jours étape par étape et que tu n'as toujours pas sorti ta 1re vidéo animée ou ta 1re page web, je t'accompagne sur WhatsApp jusqu'à ce qu'elle soit faite.</p>
+          </div>
+        </div>
+
+        <div class="bento-2">
+          <div class="glass-card">
+            <span class="card-tag" style="color: var(--green); background: var(--green-soft); border-color: rgba(0,182,122,0.3);">FAIT POUR TOI SI</span>
+            <ul class="check-list">
+              <li>Tu as un business et tu veux créer toi-même tes pubs vidéo, ton site et tes textes.</li>
+              <li>Tu es freelance, CM ou designer et tu veux vendre des pubs &amp; sites à 25 000–50 000 F+.</li>
+              <li>Tu es débutant motivé et prêt à appliquer le parcours 7 jours dans l'ordre.</li>
+            </ul>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag" style="color: var(--red); background: rgba(255,59,78,0.1); border-color: rgba(255,59,78,0.28);">À SAVOIR AVANT D'ACHETER</span>
+            <ul class="check-list cross-list">
+              <li>Ce Pack n'est pas pour toi si tu cherches à gagner de l'argent sans pratiquer.</li>
+              <li><strong>Motion Design Pro demande un ordinateur</strong> (Windows ou Mac).</li>
+              <li>Claude Masterclass et Site IA Pro se suivent aussi sur téléphone.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ + WHATSAPP RECOVERY
+         ============================================================ -->
+    <section id="faq" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">QUESTIONS FRÉQUENTES</span>
+          <h2 class="display-title">TES DERNIÈRES QUESTIONS</h2>
+        </div>
+
+        <div class="faq-wrap">
+          <details open>
+            <summary>Comment je reçois l'accès après mon paiement Mobile Money ?</summary>
+            <p>Dès validation sur la page sécurisée Chariow (Wave, Airtel Money, Moov Money, MyNITA, Amanata, Zamani Cash, MTN MoMo, carte ou crypto USDT), tu reçois ton accès immédiat par e-mail (vérifie aussi Spams/Promotions). Tu m'écris ensuite sur WhatsApp pour activer tes bonus.</p>
+          </details>
+          <details>
+            <summary>Je pars de zéro en IA, montage et code : est-ce accessible ?</summary>
+            <p>Oui. Tu n'écris pas de code et tu ne montes pas sur un logiciel complexe : tu installes les 41 Skills en un message et tu suis les vidéos étape par étape dans l'ordre.</p>
+          </details>
+          <details>
+            <summary>Faut-il obligatoirement un ordinateur ?</summary>
+            <p>Claude Masterclass et Site IA Pro peuvent se suivre sur téléphone. En revanche, Motion Design Pro nécessite un ordinateur (Windows ou Mac) pour générer et exporter les vidéos animées.</p>
+          </details>
+          <details>
+            <summary>Y a-t-il des frais cachés sur la formation ?</summary>
+            <p>Aucun frais caché : tu paies 24 900 FCFA une seule fois pour accéder aux 3 formations et aux 4 bonus. Pour produire tes vidéos de façon intensive sur la durée, un abonnement Claude est recommandé (tout est expliqué dès le Module 1).</p>
+          </details>
+          <details>
+            <summary>Que se passe-t-il si je bloque à l'installation ?</summary>
+            <p>Avec le Bonus 4 (inclus pour les 30 premiers), je t'aide directement sur WhatsApp à installer ton studio et je relis ta 1re vidéo pour te dire quoi améliorer.</p>
+          </details>
+        </div>
+
+        <div class="wa-recovery">
+          <div>
+            <strong style="color: var(--white); font-size: 15.5px; display: block;">Une question avant de payer par Mobile Money ?</strong>
+            <span style="font-size: 13.5px; color: var(--muted);">Écris-moi directement sur WhatsApp, je te réponds personnellement avant ton inscription.</span>
+          </div>
+          <a class="btn-wa" href="https://wa.me/22782461299?text=Bonjour%20Oumar%2C%20j%27ai%20une%20question%20sur%20le%20Pack%20Cr%C3%A9ateur%20IA" target="_blank" rel="noopener">
+            💬 Écrire sur WhatsApp (+227 82 46 12 99)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <div style="display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 800; color: var(--white); font-size: 16px;">
+            <svg width="24" height="24" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="14" height="14" rx="4" fill="#fff"/>
+              <path d="M5.5 11.2V4.8h3.4c1.3 0 2.1.75 2.1 1.9 0 1.15-.8 1.9-2.1 1.9H7.2v2.6H5.5Z" fill="#040406"/>
+            </svg>
+            <span>Pack Créateur IA</span>
+          </div>
+          <p>Le système complet pour créer tes pubs animées, tes sites web et tes textes qui vendent avec l'IA.</p>
+        </div>
+
+        <div class="foot-col">
+          <h4>Formations</h4>
+          <ul>
+            <li><a href="#programme">Motion Design Pro</a></li>
+            <li><a href="#programme">Site IA Pro</a></li>
+            <li><a href="#programme">Claude Masterclass</a></li>
+            <li><a href="#programme">41 Skills &amp; 154 Prompts</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>Démos en direct</h4>
+          <ul>
+            <li><a href="#realisations">Pubs Motion Design</a></li>
+            <li><a href="https://wongari-excellence-m-dicale.vercel.app/" target="_blank" rel="noopener">Polyclinique Wongari</a></li>
+            <li><a href="https://apple-housse-pro.vercel.app/" target="_blank" rel="noopener">Apple Housse Pro</a></li>
+            <li><a href="https://onlineshop-virid-tau.vercel.app/" target="_blank" rel="noopener">Niamey Market</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>Garanties</h4>
+          <ul>
+            <li><a href="#garanties">Satisfait ou remboursé 7j</a></li>
+            <li><a href="#garanties">Garantie 1re Réalisation</a></li>
+            <li><a href="#tarif">Offre 30 premiers</a></li>
+            <li><a href="#faq">Questions fréquentes</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>Contact &amp; Accès</h4>
+          <ul>
+            <li><a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="js-checkout">Paiement Mobile Money</a></li>
+            <li><a href="https://wa.me/22782461299" target="_blank" rel="noopener">WhatsApp +227 82 46 12 99</a></li>
+            <li><a href="#resultats">Retours élèves</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2027 Oumar · Pack Créateur IA — Indépendant d'Anthropic et d'ElevenLabs.</span>
+        <div style="display: flex; align-items: center; gap: 16px;">
+          <a href="https://wa.me/22782461299" target="_blank" rel="noopener">WhatsApp Direct</a>
+          <span class="foot-lang">Français · FCFA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bar">
+    <div>
+      <s style="font-family: var(--font-mono); font-size: 11px; color: var(--muted); display: block;">39 900 FCFA</s>
+      <strong style="font-family: var(--font-display); font-size: 18px; color: var(--white);">24 900 FCFA</strong>
+    </div>
+    <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout" style="padding: 10px 18px; font-size: 14px; border-radius: 10px;">
+      Rejoindre le Pack →
+    </a>
+  </div>
+
+  <script>
+    // Side preview videos: autoplay on desktop only (hidden + not downloaded on mobile)
+    if (matchMedia('(min-width: 900px)').matches) {
+      document.querySelectorAll('[data-desktop-autoplay]').forEach((v) => v.play().catch(() => {}));
+    }
+
+    // Sound toggles on top 3 live preview videos
+    const previewBoxes = document.querySelectorAll('[data-preview]');
+    previewBoxes.forEach((box) => {
+      const vid = box.querySelector('video');
+      const btn = box.querySelector('.show-sound');
+      if (!vid || !btn) return;
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willUnmute = vid.muted;
+        // Mute all previews first
+        previewBoxes.forEach((b) => {
+          const v = b.querySelector('video');
+          const sb = b.querySelector('.show-sound');
+          if (v) v.muted = true;
+          if (sb) sb.textContent = sb.textContent.includes('Activer') ? '🔇 Activer le son' : '🔇 Son';
+        });
+        if (willUnmute) {
+          vid.muted = false;
+          vid.play().catch(() => {});
+          btn.textContent = '🔊 Son activé';
+        }
+      });
+    });
+
+    // Full gallery video cards: click to play with sound
+    const galleryCards = document.querySelectorAll('[data-video-card]');
+    galleryCards.forEach((card) => {
+      const vid = card.querySelector('video');
+      card.addEventListener('click', () => {
+        if (vid.paused) {
+          // Mute top previews & pause other gallery videos
+          previewBoxes.forEach((b) => { const v = b.querySelector('video'); if (v) v.muted = true; });
+          galleryCards.forEach((other) => {
+            const ov = other.querySelector('video');
+            if (ov !== vid) { ov.pause(); other.classList.remove('playing'); }
+          });
+          vid.controls = true;
+          vid.play().catch(() => {});
+          card.classList.add('playing');
+        } else {
+          vid.pause();
+          card.classList.remove('playing');
+        }
+      });
+      vid.addEventListener('ended', () => card.classList.remove('playing'));
+    });
+
+    // Interactive segmented filter tabs for Sites IA Pro
+    const segTabs = document.querySelectorAll('.seg-tab');
+    const siteCards = document.querySelectorAll('.site-card[data-cat]');
+    segTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        segTabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        siteCards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.cat === filter;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+
+    // Meta Pixel InitiateCheckout tracking on all Chariow checkout links
+    document.querySelectorAll('.js-checkout').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const eventId = 'chk_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+        if (window.fbq) {
+          fbq('track', 'InitiateCheckout', {
+            content_name: 'Pack Createur IA 2027',
+            value: 24900,
+            currency: 'XOF'
+          }, { eventID: eventId });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
