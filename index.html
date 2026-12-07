@@ -221,10 +221,10 @@
     /* Mobile : promesse + CTA d'abord, une seule vidéo (la vedette) en dessous */
     .hero-wrap > .showcase-grid, .hero-wrap > .hero-center { width: 100%; }
     .hero-wrap > .hero-center { order: -1; margin-bottom: 44px; }
-    .show-card.show-side { display: none; }
+    .show-card.featured { order: -1; }
     @media (min-width: 900px) {
+      .show-card.featured { order: 0; }
       .hero-wrap > .hero-center { order: 0; margin-bottom: 0; }
-      .show-card.show-side { display: flex; }
     }
 
     .showcase-grid {
@@ -256,7 +256,11 @@
       position: relative; border-radius: 12px; overflow: hidden; background: #000;
       aspect-ratio: 16 / 10; cursor: pointer;
     }
-    .show-media video { width: 100%; height: 100%; object-fit: cover; }
+    .show-media video, .show-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .show-copy { aspect-ratio: auto; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 34px 14px 14px; background: var(--surface-2); text-decoration: none; }
+    .copy-before, .copy-after { display: block; font-size: 12.5px; line-height: 1.4; padding: 8px 10px; border-radius: 10px; }
+    .copy-before { color: var(--muted); background: rgba(255,59,78,0.08); border: 1px solid rgba(255,59,78,0.25); text-decoration: line-through; }
+    .copy-after { color: var(--white); background: rgba(0,182,122,0.1); border: 1px solid rgba(0,182,122,0.3); }
     .show-media-badge {
       position: absolute; left: 10px; top: 10px; z-index: 3;
       padding: 4px 9px; border-radius: 6px; background: rgba(4, 4, 6, 0.78);
@@ -739,16 +743,14 @@
     <div class="showcase-grid">
       <!-- Card 1 -->
       <div class="show-card show-side">
-        <div class="show-media" data-preview>
-          <span class="show-media-badge">PUB CLIENT · 16:9</span>
-          <video muted loop playsinline preload="none" data-desktop-autoplay poster="media/video2.jpg">
-            <source src="media/video2.mp4" type="video/mp4">
-          </video>
-          <button class="show-sound" type="button">🔇 Son</button>
+        <div class="show-media">
+          <span class="show-media-badge">2 · TON SITE PRO</span>
+          <img src="media/site-wongari.jpg" alt="Site de la Polyclinique Wongari créé avec Site IA Pro" decoding="async">
+          <a href="#sites" class="show-more-pill"><span>Voir les 5 sites →</span></a>
         </div>
         <div class="show-info">
-          <h3>Abib Digit · Motion IA</h3>
-          <p>Pub animée niveau studio générée via Claude sans After Effects.</p>
+          <h3>Site IA Pro</h3>
+          <p>Ton site en ligne avec bouton WhatsApp pour recevoir tes commandes.</p>
         </div>
       </div>
 
@@ -756,32 +758,28 @@
       <div class="show-card featured">
         <span class="ribbon">BEST-FORMAT</span>
         <div class="show-media" data-preview>
-          <span class="show-media-badge">STUDIO IA · DÉMO LIVE</span>
+          <span class="show-media-badge">1 · TA PUB ANIMÉE</span>
           <video autoplay muted loop playsinline poster="media/djobdici.jpg">
             <source src="media/djobdici.mp4" type="video/mp4">
           </video>
           <button class="show-sound" type="button">🔇 Activer le son</button>
         </div>
         <div class="show-info">
-          <h3>Motion Design Pro + 41 Skills</h3>
+          <h3>Motion Design Pro</h3>
           <p>Tu expliques ton projet à Claude, il fabrique ta pub en 16:9 et 9:16.</p>
         </div>
       </div>
 
       <!-- Card 3 (More videos trigger) -->
       <div class="show-card show-side">
-        <div class="show-media">
-          <span class="show-media-badge">TIKTOK / REELS · 9:16</span>
-          <video muted loop playsinline preload="none" data-desktop-autoplay poster="media/video1.jpg">
-            <source src="media/video1.mp4" type="video/mp4">
-          </video>
-          <a href="#realisations" class="show-more-pill">
-            <span>Voir les 4 vidéos →</span>
-          </a>
-        </div>
+        <a href="#textes" class="show-media show-copy">
+          <span class="show-media-badge">3 · TES TEXTES DE VENTE</span>
+          <span class="copy-before">« Nouveaux arrivages, venez nombreux 🙏 »</span>
+          <span class="copy-after">« Ta peau tire après la douche ? Notre karité pur règle ça en 3 jours. 2 500 F le pot, livré aujourd'hui. Écris KARITÉ sur WhatsApp. »</span>
+        </a>
         <div class="show-info">
-          <h3>Formats Courts &amp; Sites Pro</h3>
-          <p>Ta 1re pub pour Reels, TikTok et statuts WhatsApp, et ton 1er site, en 24 h.</p>
+          <h3>Claude Masterclass</h3>
+          <p>Tes posts, tes pubs Facebook et tes réponses clients qui font acheter.</p>
         </div>
       </div>
     </div>
@@ -794,11 +792,11 @@
       </div>
 
       <h1 class="display-title">
-        CRÉE TOI-MÊME LES PUBS<br>ANIMÉES DE TON BUSINESS
+        TOUT CE QU'IL FAUT<br>POUR VENDRE EN LIGNE
       </h1>
 
       <p class="hero-sub">
-        <strong style="color: var(--white);">Sans payer 25 000 F à un studio à chaque promo.</strong> Tu expliques ton business à Claude, il fabrique ta pub, sans montage ni After Effects. En 24 h, ta 1re pub animée et ton site pro sont prêts, avec tes textes de vente en bonus.
+        <strong style="color: var(--white);">Ta pub animée, ton site pro et tes textes de vente, faits par toi en 24 h.</strong> Tu expliques ton business à Claude, il fabrique tout, sans montage ni code. Sans payer un studio (25 000 F), une agence web (25 000 F) ni un copywriter (15 000 F).
       </p>
 
       <a href="https://digigenie.mychariow.shop/prd_ps8ig6bc/checkout" class="cta-split js-checkout">
@@ -1024,10 +1022,28 @@
       <div class="wrap">
         <div class="sec-head">
           <span class="sec-eyebrow">LE VRAI PROBLÈME · POURQUOI TU PERDS DES CLIENTS</span>
-          <h2 class="display-title">TU PAIES POUR CHAQUE PUB,<br>OU TU RESTES INVISIBLE ?</h2>
+          <h2 class="display-title">POUR VENDRE EN LIGNE,<br>IL TE FAUT 3 CHOSES</h2>
           <p class="sec-sub">
-            Un studio te demande <strong style="color: var(--white);">25 000 FCFA</strong> pour une seule pub animée. Une agence demande bien plus pour un site. Alors tu publies une photo avec un texte écrit à la va-vite, et tu regardes tes concurrents passer devant toi avec des vidéos propres.
+            Une pub qui arrête le scroll, un site où commander, et des textes qui donnent envie d'acheter. Si tu paies quelqu'un pour chacune, ça fait <strong style="color: var(--white);">65 000 FCFA</strong>, et tu repaies à chaque promo. Alors tu publies une photo avec un texte écrit à la va-vite, et tes concurrents passent devant toi.
           </p>
+        </div>
+
+        <div class="bento-3" style="margin-bottom: 24px;">
+          <div class="glass-card">
+            <span class="card-val">LA PUB · CHEZ UN STUDIO</span>
+            <div class="roi-num">25 000 F</div>
+            <p>À chaque promo. <strong style="color: var(--white);">Motion Design Pro</strong> t'apprend à la faire toi-même avec Claude.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-val">LE SITE · CHEZ UNE AGENCE</span>
+            <div class="roi-num">25 000 F</div>
+            <p>Plus les retouches. <strong style="color: var(--white);">Site IA Pro</strong> t'apprend à le créer et le mettre en ligne toi-même.</p>
+          </div>
+          <div class="glass-card">
+            <span class="card-val">LES TEXTES · CHEZ UN COPYWRITER</span>
+            <div class="roi-num">15 000 F</div>
+            <p>Pour quelques textes. <strong style="color: var(--white);">Claude Masterclass</strong> t'apprend à écrire les tiens en quelques minutes.</p>
+          </div>
         </div>
 
         <div class="bento-2" style="margin-bottom: 24px;">
@@ -1061,8 +1077,8 @@
     <section id="realisations" class="sec-divider">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-eyebrow">SHOWING &gt; TELLING · DÉMOS COMPLÈTES</span>
-          <h2 class="display-title">REGARDE D'ABORD LE RÉSULTAT</h2>
+          <span class="sec-eyebrow">1 / 3 · TES PUBS ANIMÉES · MOTION DESIGN PRO</span>
+          <h2 class="display-title">VOILÀ LES PUBS QUE TU VAS CRÉER</h2>
           <p class="sec-sub">Clique sur n'importe quelle vidéo pour l'écouter avec le son. Toutes ont été produites avec la méthode enseignée dans le Pack.</p>
         </div>
 
@@ -1107,6 +1123,117 @@
             <div class="vid-foot"><strong>Créer du contenu</strong><span>TIKTOK / REELS / WHATSAPP · 9:16</span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LIVE WEBSITES SHOWCASE (Site IA Pro Proof + Interactive Tabs)
+         ============================================================ -->
+    <section id="sites" class="sec-divider" style="overflow: hidden;">
+      <div class="dot-grid" aria-hidden="true" style="opacity: 0.35;"></div>
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom: 28px;">
+          <span class="sec-eyebrow">2 / 3 · TON SITE PRO · SITE IA PRO</span>
+          <h2 class="display-title">ET VOILÀ LES SITES QUE TU VAS CRÉER</h2>
+          <p class="sec-sub">Cliniques, boutiques tech, e-commerce, restaurants : des sites rapides, en HTTPS, avec bouton WhatsApp intégré pour recevoir les commandes.</p>
+        </div>
+
+        <div style="text-align: center;">
+          <div class="seg-tabs" role="tablist" aria-label="Filtrer les sites par catégorie">
+            <button class="seg-tab active" type="button" data-filter="all">Tous (5)</button>
+            <button class="seg-tab" type="button" data-filter="sante">Santé &amp; Cliniques</button>
+            <button class="seg-tab" type="button" data-filter="commerce">E-commerce &amp; Tech</button>
+            <button class="seg-tab" type="button" data-filter="resto">Restaurant</button>
+          </div>
+        </div>
+
+        <div class="sites-grid">
+          <article class="site-card" data-cat="sante">
+            <div class="site-shot">
+              <img src="media/site-wongari.jpg" alt="Site Polyclinique Médicale Wongari Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">SANTÉ · CLINIQUE</span>
+              <div class="site-name">Polyclinique Wongari</div>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="commerce">
+            <div class="site-shot">
+              <img src="media/site-applehousse.jpg" alt="Site e-commerce Apple Housse Pro Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">BOUTIQUE · TECH</span>
+              <div class="site-name">Apple Housse Pro</div>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="sante">
+            <div class="site-shot">
+              <img src="media/site-sahelsante.jpg" alt="Site Sahel Santé Polyclinique Niamey" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">MÉDICAL · PREMIUM</span>
+              <div class="site-name">Sahel Santé</div>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="resto">
+            <div class="site-shot">
+              <img src="media/site-legourmet.jpg" alt="Site Le Gourmet Restaurant Niamey avec commande WhatsApp" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">RESTAURANT · WHATSAPP</span>
+              <div class="site-name">Le Gourmet Niamey</div>
+            </div>
+          </article>
+
+          <article class="site-card" data-cat="commerce">
+            <div class="site-shot">
+              <img src="media/site-niameymarket.jpg" alt="Boutique e-commerce Niamey Market avec commande WhatsApp" decoding="async">
+            </div>
+            <div class="site-info">
+              <span class="site-cat">E-COMMERCE · FCFA</span>
+              <div class="site-name">Niamey Market</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="meta-proof">
+          💡 <strong>Preuve en direct :</strong> même cette page de vente que tu es en train de consulter a été construite avec la méthode du Pack — sans agence et sans coder à la main.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TEXTES DE VENTE (Claude Masterclass) : avant / après
+         ============================================================ -->
+    <section id="textes" class="sec-divider">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-eyebrow">3 / 3 · TES TEXTES DE VENTE · CLAUDE MASTERCLASS</span>
+          <h2 class="display-title">LE MÊME PRODUIT,<br>DEUX TEXTES</h2>
+          <p class="sec-sub">À gauche, ce que la plupart publient. À droite, le même message écrit avec la méthode CIBLE+ du Pack, en quelques minutes.</p>
+        </div>
+
+        <div class="bento-3">
+          <div class="glass-card">
+            <span class="card-tag">POST FACEBOOK</span>
+            <span class="copy-before">« Nouveaux arrivages ! Venez nombreux 🙏 »</span>
+            <span class="copy-after" style="margin-top: 10px;">« Ta peau tire après la douche ? Notre beurre de karité pur règle ça en 3 jours. 2 500 F le pot, livré aujourd'hui à Niamey. Écris KARITÉ sur WhatsApp. »</span>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">RÉPONSE « C'EST COMBIEN ? »</span>
+            <span class="copy-before">« 15 000 F. »</span>
+            <span class="copy-after" style="margin-top: 10px;">« 15 000 F, livraison offerte aujourd'hui. Il me reste 3 pièces en noir et 2 en beige : je te mets laquelle de côté ? »</span>
+          </div>
+          <div class="glass-card">
+            <span class="card-tag">RELANCE CLIENT</span>
+            <span class="copy-before">« Bonjour, vous êtes toujours intéressé ? »</span>
+            <span class="copy-after" style="margin-top: 10px;">« Bonjour Awa, le modèle que tu as aimé revient demain en quantité limitée. Je t'en garde un jusqu'à 18 h ? »</span>
+          </div>
+        </div>
+        <p style="font-size: 12.5px; color: var(--muted); text-align: center; margin-top: 16px;">Exemples écrits avec la méthode du Pack. Tu adaptes les prompts à tes produits et à tes prix.</p>
       </div>
     </section>
 
@@ -1186,85 +1313,6 @@
               <strong>14 900 FCFA</strong>
             </span>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         LIVE WEBSITES SHOWCASE (Site IA Pro Proof + Interactive Tabs)
-         ============================================================ -->
-    <section id="sites" class="sec-divider" style="overflow: hidden;">
-      <div class="dot-grid" aria-hidden="true" style="opacity: 0.35;"></div>
-      <div class="wrap">
-        <div class="sec-head" style="margin-bottom: 28px;">
-          <span class="sec-eyebrow">SITE IA PRO · SITES EN LIGNE CLIQUABLES</span>
-          <h2 class="display-title">ET VOILÀ LES SITES QUE TU VAS CRÉER</h2>
-          <p class="sec-sub">Cliniques, boutiques tech, e-commerce, restaurants : des sites rapides, en HTTPS, avec bouton WhatsApp intégré — cliquables en direct.</p>
-        </div>
-
-        <div style="text-align: center;">
-          <div class="seg-tabs" role="tablist" aria-label="Filtrer les sites par catégorie">
-            <button class="seg-tab active" type="button" data-filter="all">Tous (5)</button>
-            <button class="seg-tab" type="button" data-filter="sante">Santé &amp; Cliniques</button>
-            <button class="seg-tab" type="button" data-filter="commerce">E-commerce &amp; Tech</button>
-            <button class="seg-tab" type="button" data-filter="resto">Restaurant</button>
-          </div>
-        </div>
-
-        <div class="sites-grid">
-          <article class="site-card" data-cat="sante">
-            <div class="site-shot">
-              <img src="media/site-wongari.jpg" alt="Site Polyclinique Médicale Wongari Niamey" decoding="async">
-            </div>
-            <div class="site-info">
-              <span class="site-cat">SANTÉ · CLINIQUE</span>
-              <div class="site-name">Polyclinique Wongari</div>
-            </div>
-          </article>
-
-          <article class="site-card" data-cat="commerce">
-            <div class="site-shot">
-              <img src="media/site-applehousse.jpg" alt="Site e-commerce Apple Housse Pro Niamey" decoding="async">
-            </div>
-            <div class="site-info">
-              <span class="site-cat">BOUTIQUE · TECH</span>
-              <div class="site-name">Apple Housse Pro</div>
-            </div>
-          </article>
-
-          <article class="site-card" data-cat="sante">
-            <div class="site-shot">
-              <img src="media/site-sahelsante.jpg" alt="Site Sahel Santé Polyclinique Niamey" decoding="async">
-            </div>
-            <div class="site-info">
-              <span class="site-cat">MÉDICAL · PREMIUM</span>
-              <div class="site-name">Sahel Santé</div>
-            </div>
-          </article>
-
-          <article class="site-card" data-cat="resto">
-            <div class="site-shot">
-              <img src="media/site-legourmet.jpg" alt="Site Le Gourmet Restaurant Niamey avec commande WhatsApp" decoding="async">
-            </div>
-            <div class="site-info">
-              <span class="site-cat">RESTAURANT · WHATSAPP</span>
-              <div class="site-name">Le Gourmet Niamey</div>
-            </div>
-          </article>
-
-          <article class="site-card" data-cat="commerce">
-            <div class="site-shot">
-              <img src="media/site-niameymarket.jpg" alt="Boutique e-commerce Niamey Market avec commande WhatsApp" decoding="async">
-            </div>
-            <div class="site-info">
-              <span class="site-cat">E-COMMERCE · FCFA</span>
-              <div class="site-name">Niamey Market</div>
-            </div>
-          </article>
-        </div>
-
-        <div class="meta-proof">
-          💡 <strong>Preuve en direct :</strong> même cette page de vente que tu es en train de consulter a été construite avec la méthode du Pack — sans agence et sans coder à la main.
         </div>
       </div>
     </section>
